@@ -88,7 +88,7 @@ function renderFooter() {
     ?>
     <footer class="site-footer mt-4">
         <div class="container">
-            Avtor: Ime Priimek
+            Avtor: Ana Davčik
         </div>
     </footer>
     <?php

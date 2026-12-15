@@ -10,61 +10,69 @@ body {
     background-color: var(--whole-background);
     font-family: Arial, sans-serif;
 }
-header {
+
+.site-header {
     background-color: var(--header-background);
-    color: white;
-    padding: 25px;
-    margin-top: 20px;
-    border-radius: 1px;
+    padding: 15px;
+    min-height: 60px;
 }
-
-header h3 {
-    margin: 0;
-}
-
-header a {
+.site-title {
     color: var(--text-color);
     text-decoration: none;
+    font-size: 20px;
 }
-
-header a:hover {
+.site-title:hover {
     color: var(--hover-color);
 }
 
-.main-content {
-    padding-top: 30px;
-    padding-bottom: 30px;
+.logged-user {
+    font-size: 13px;
 }
 
-section h2 {
-    margin-bottom: 20px;
+.login-container {
+    width: 300px;
+    max-width: 100%;
+    margin: 30px auto 60px auto;
+}
+.login-container h5 {
+    font-size: 16px;
+}
+
+
+.main-content {
+    margin-top: 20px;
+    margin-bottom: 30px;
 }
 
 #genreList .list-group-item {
     cursor: pointer;
 }
+
 #movieTable tbody tr {
     cursor: pointer;
 }
 
 
-footer {
+.site-footer {
     background-color: var(--footer-background);
+    padding: 18px 15px;
+    margin-bottom: 20px;
     color: var(--text-color);
-    padding: 20px;
-    border-radius: 1px;
-}
-footer h4 {
-    margin: 0;
 }
 
 
-@media screen and (max-width: 800px) {
-    section {
-        margin-bottom: 35px;
+@media screen and (max-width: 767px) {
+
+    .logged-user {
+        font-size: 11px;
     }
 
-    header h1 {
-        font-size: 26px;
+    .site-title {
+        font-size: 17px;
     }
+
+    .main-content section {
+        margin-bottom: 25px;
+    }
+
 }

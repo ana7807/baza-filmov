@@ -1,3 +1,7 @@
+2026-12-15 | 7b9ca01 | popravljen css stil za nove strani
+2026-12-15 | ca6d08f | strana administratorji, uredi administratorje
+2026-12-15 | 62ee0e1 | prijava in odjava
+2026-12-15 | 4bf197c | ustvarjene osnovne funkcije php
 2026-12-09 | 592a42e | dodan javascript
 2026-12-08 | 4f5ed33 | dodan css za index
 2026-12-08 | f0d29b7 | dodana index strana

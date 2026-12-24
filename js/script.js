@@ -88,7 +88,7 @@ $(document).ready(function() {
     });
 
 
-    $("#movieTableBody").on("click", "tr", function() {w
+    $("#movieTableBody").on("click", "tr", function() {
         $(this).toggleClass("table-danger");
     });
 

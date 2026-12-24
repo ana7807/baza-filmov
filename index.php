@@ -53,7 +53,7 @@ require_once "funkcije.php";
                         <ul id="genreList" class="list-group">
                             <li class="list-group-item">Drama</li>
                             <li class="list-group-item">Triler</li>
-                            <li class="list-group-item">Grožljivka</li>
+                            <li class="list-group-item">Grozljivka</li>
                         </ul>
                     </section>
                     <section class="col-12 col-md-6">
